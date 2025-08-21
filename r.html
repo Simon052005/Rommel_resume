@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>My Resume</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="header-container">
+      <h1>Rommel Simon</h1>
+      <p class="tagline">Web Developer</p>
+    </div>
+  </header>
+
+  <!-- About Me Section -->
+  <section class="about">
+    <div class="content-container">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate web developer with a focus on creating dynamic and responsive web applications. 
+        With a background in information technology and a keen interest in modern web technologies, I strive to build 
+        user-friendly interfaces and efficient back-end systems.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education">
+    <div class="content-container">
+      <h2>Education</h2>
+      <ul>
+        <li>Dominican College of Tarlac bachelor of science in information technology(2023)</li>
+        <li>Sta. Rosa National High School(2019)</li>
+        <li>Guinawedan Elementary School(2015)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <div class="content-container">
+      <h2>Skills</h2>
+      <ul>
+        <li>I can play instrument</li>
+        <li>Web Designer</li>
+        <li>Version Control (Git & GitHub)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects">
+    <div class="content-container">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Project 1:</strong> E-commerce website with shopping cart functionality.</li>
+        <li><strong>Project 2:</strong> Task management application with user authentication.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <div class="content-container">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="email" id="email" placeholder="Enter your email" required />
+        <textarea id="message" placeholder="Leave a message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Comments Section -->
+  <section class="comments">
+    <div class="content-container">
+      <h2>Leave a Comment</h2>
+      <form id="comment-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <textarea id="comment" placeholder="Your Comment" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <div id="comment-list"></div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <button id="download-btn">Download Resume</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
